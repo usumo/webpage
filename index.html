@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested Div Table</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        /* --- STYLING FOR THE NEW DIVS --- */
+        .parent-div {
+            border: 3px solid #343a40; /* Bold dark border */
+            padding: 20px; /* Padding for the parent */
+            background-color: #ffffff;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .child-div {
+            border: 2px solid #343a40; /* Dashed teal border */
+        }
+        /* --- END OF NEW STYLES --- */
+
+        table {
+            border-collapse: separate;
+            border-spacing: 4px;
+            width: 100%; /* Make table fill the container */
+        }
+
+        td, th {
+            padding: 15px;
+            text-align: center;
+            vertical-align: middle;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: solid 2px #343a40;
+            
+        }
+
+        [scope="col"] {
+            background-color: #008080;
+            color: white;
+        }
+
+        [scope="normal"] {
+            background-color: #f5f5dc;
+            color: #333;
+        }
+        
+        [scope="green"] {
+            background-color: #a7d081;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="parent-div">
+        <div class="child-div">
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="6" scope="col">Table Title</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td scope="normal">1</td>
+                        <td scope="normal">2</td>
+                        <td scope="normal">3</td>
+                        <td scope="normal">4</td>
+                        <td scope="normal">5</td>
+                        <td scope="normal">6</td>
+                    </tr>
+                    <tr>
+                        <td scope="green" colspan="3">7</td>
+                        <td scope="green" colspan="3">8</td>
+                    </tr>
+                    <tr>
+                        <td scope="green" rowspan="2">9</td>
+                        <td scope="normal">10</td>
+                        <td scope="green" rowspan="2">11</td>
+                        <td scope="normal">12</td>
+                        <td scope="green" rowspan="2">13</td>
+                        <td scope="normal">14</td>
+                    </tr>
+                    <tr>
+                        <td scope="normal">15</td>
+                        <td scope="normal">16</td>
+                        <td scope="normal">17</td>
+                    </tr>
+                    <tr>
+                        <td scope="normal">18</td>
+                        <td scope="normal">19</td>
+                        <td scope="normal">20</td>
+                        <td scope="normal">21</td>
+                        <td scope="normal">22</td>
+                        <td scope="normal">23</td>
+                    </tr>
+                    <tr>
+                        <td scope="normal">24</td>
+                        <td scope="green" colspan="4" rowspan="3">25</td>
+                        <td scope="normal">25</td>
+                    </tr>
+                    <tr>
+                        <td scope="normal">26</td>
+                        <td scope="normal">27</td>
+                    </tr>
+                    <tr>
+                        <td scope="normal">28</td>
+                        <td scope="normal">29</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="6" scope="col">Table footnone</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
